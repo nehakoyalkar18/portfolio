@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Neha Koyalkar</h1>
+        <p>Aspiring Cybersecurity Analyst & Python Developer</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Hello! I am Neha, passionate about technology, coding, and problem-solving.</p>
+    </section>
+
+    <section>
+        <h2>Contact Me</h2>
+        <form action="/contact" method="POST">
+            <input type="text" name="name" placeholder="Your name" required><br>
+            <input type="email" name="email" placeholder="Your Email" required><br>
+            <textarea name="message" placeholder="Your Message" required></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+</body>
+</html>
